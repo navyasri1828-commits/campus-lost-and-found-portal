@@ -2,7 +2,7 @@
 const express = require("express");
 const router = express.Router();
 
-const Claim = require("../models/claim");
+const Claim = require("../models/Claim");
 const Item = require("../models/item");
 const Message = require("../models/Message");
 const verifyToken = require("../middleware/authMiddleware");
