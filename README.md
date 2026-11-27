@@ -118,7 +118,22 @@ Open the `frontend` folder in Visual Studio Code and launch `index.html` using t
 
 Screenshots of the application will be added here.
 
-<!-- Add screenshots here -->
+## 📸 Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Lost and Found Items
+![Items](screenshots/items.png)
+
+### Claims
+![Claims](screenshots/claims.png)
+
+### Chat
+![Chat](screenshots/chat.png)
 
 ## 🎯 Project Objective
 
