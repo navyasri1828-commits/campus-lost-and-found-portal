@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard - Campus Lost & Found</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Campus Lost & Found</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Student Dashboard</h1>
+        <p id="welcomeMessage">Welcome!</p>
+    </section>
+
+    <section class="items">
+        <h2>Manage Your Items</h2>
+
+        <div class="item-container">
+
+            <div class="item-card">
+                <h3>Report Lost Item</h3>
+                <p>Report something you lost on campus.</p>
+                <button onclick="location.href='index.html'">
+                    Report Lost
+                </button>
+            </div>
+
+            <div class="item-card">
+                <h3>Report Found Item</h3>
+                <p>Help someone find their belongings.</p>
+                <button onclick="location.href='index.html'">
+                    Report Found
+                </button>
+            </div>
+
+            <div class="item-card">
+                <h3>My Reports</h3>
+                <p>View all items you have reported.</p>
+                <button onclick="document.getElementById('myReportsSection').scrollIntoView({behavior:'smooth'})">
+                    View My Reports
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- MY REPORTS -->
+
+    <section class="items" id="myReportsSection">
+
+        <h2>My Reports</h2>
+
+        <div class="item-container" id="myReportsContainer">
+            <p id="reportsMessage">Loading your reports...</p>
+        </div>
+
+    </section>
+
+
+    <!-- MY SUBMITTED CLAIMS -->
+
+    <section class="items" id="myClaimsSection">
+
+        <h2>My Submitted Claims</h2>
+
+        <p>Track the claims you have submitted.</p>
+
+        <div class="item-container" id="myClaimsContainer">
+            <p id="myClaimsMessage">Loading your claims...</p>
+        </div>
+
+    </section>
+
+
+    <!-- CLAIMS RECEIVED -->
+
+    <section class="items" id="receivedClaimsSection">
+
+        <h2>Claims Received on My Items</h2>
+
+        <p>Review claims submitted by other students.</p>
+
+        <div class="item-container" id="receivedClaimsContainer">
+            <p id="receivedClaimsMessage">Loading received claims...</p>
+        </div>
+
+    </section>
+
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

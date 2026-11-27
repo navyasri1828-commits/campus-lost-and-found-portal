@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Lost and Found</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    
+<header>
+    <h2>Campus Lost & Found</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#recentItems">Lost & Found Items</a>
+
+        <a href="login.html" id="loginLink">Login</a>
+        <a href="register.html" id="registerLink">Register</a>
+
+        <div class="profile-menu" id="profileMenu" style="display:none;">
+
+            <button type="button" class="profile-icon" id="profileButton">
+                <span>👤</span>
+            </button>
+
+            <div class="profile-dropdown" id="profileDropdown">
+                <h3 id="profileName">My Profile</h3>
+                <p id="profileEmail"></p>
+
+                <a href="dashboard.html">My Dashboard</a>
+                <button type="button" id="logoutButton">Logout</button>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <h1>Lost Something on Campus?</h1>
+
+        <p>
+            Don't worry! Find your belongings
+            or help someone find theirs.
+        </p>
+
+        <!-- SEARCH -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by item name or keyword..."
+            >
+
+            <button type="button" id="searchButton">
+                Search
+            </button>
+
+        </div>
+
+        <!-- REPORT BUTTONS -->
+        <div class="buttons">
+
+            <button
+                type="button"
+                onclick="showReportForm('Lost')">
+
+                Report Lost Item
+
+            </button>
+
+            <button
+                type="button"
+                onclick="showReportForm('Found')">
+
+                Report Found Item
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- REPORT FORM SECTION -->
+    <section
+        class="report-section"
+        id="reportSection">
+
+        <h2 id="formTitle">Report an Item</h2>
+
+        <form id="reportForm">
+
+            <label for="itemName">Item Name</label>
+
+            <input
+                type="text"
+                id="itemName"
+                placeholder="Enter item name"
+                required
+            >
+
+            <label for="reportType">Report Type</label>
+
+            <select id="reportType" required>
+
+                <option value="Lost">Lost Item</option>
+                <option value="Found">Found Item</option>
+
+            </select>
+
+            <label for="category">Category</label>
+
+            <select id="category" required>
+
+                <option value="">Select category</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Books">Books</option>
+                <option value="Documents">Documents</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Other">Other</option>
+
+            </select>
+
+            <label for="description">Description</label>
+
+            <textarea
+                id="description"
+                placeholder="Describe the item"
+                required>
+            </textarea>
+
+            <label for="location">Location</label>
+
+            <input
+                type="text"
+                id="location"
+                placeholder="Where was it lost or found?"
+                required
+            >
+
+            <label for="itemDate">Date</label>
+
+            <input
+                type="date"
+                id="itemDate"
+                required
+            >
+
+            <button type="submit">
+                Submit Report
+            </button>
+
+        </form>
+
+        <p id="formMessage"></p>
+
+    </section>
+
+
+    <!-- RECENTLY REPORTED ITEMS -->
+    <section class="items" id="recentItems">
+
+        <h2>Recently Reported Items</h2>
+
+        <!-- FILTER SECTION -->
+        <div class="search-filters">
+
+            <h3>Find Items</h3>
+
+            <label for="categoryFilter">Category</label>
+
+            <select id="categoryFilter">
+
+                <option value="">All Categories</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Books">Books</option>
+                <option value="Documents">Documents</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Other">Other</option>
+
+            </select>
+
+            <label for="locationFilter">Location</label>
+
+            <input
+                type="text"
+                id="locationFilter"
+                placeholder="Enter campus location"
+            >
+
+            <label for="typeFilter">Report Type</label>
+
+            <select id="typeFilter">
+
+                <option value="">All Items</option>
+                <option value="Lost">Lost Items</option>
+                <option value="Found">Found Items</option>
+
+            </select>
+
+            <button type="button" id="filterButton">
+                Apply Filters
+            </button>
+
+            <button type="button" id="clearFiltersButton">
+                Clear Filters
+            </button>
+
+        </div>
+
+
+        <!-- ITEM CARDS -->
+        <div class="item-container" id="itemContainer">
+
+            <p>Loading items...</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- REPORT FORM BUTTON FUNCTION -->
+    <script>
+
+        function showReportForm(type) {
+
+            const form = document.getElementById("reportSection");
+            const reportType = document.getElementById("reportType");
+            const formTitle = document.getElementById("formTitle");
+
+            // Make the form visible
+            form.style.display = "block";
+
+            // Set Lost or Found
+            reportType.value = type;
+
+            // Change heading
+            formTitle.textContent = "Report " + type + " Item";
+
+            // Scroll to the form
+            form.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+
+        }
+
+    </script>
+
+
+    <!-- MAIN JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

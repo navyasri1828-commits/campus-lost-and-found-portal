@@ -1,0 +1,703 @@
+
+/* General styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #222;
+}
+
+/* Navigation bar */
+
+header {
+    background-color: #142b4a;
+    color: white;
+    padding: 20px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ffc857;
+}
+
+/* Hero section */
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+
+    background-color: #e8eef8;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #142b4a;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Search bar */
+
+.hero input {
+    padding: 13px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #ffc857;
+    color: #142b4a;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #f0b332;
+}
+
+/* Hero buttons */
+
+.buttons {
+    margin-top: 25px;
+}
+
+.buttons button {
+    margin: 5px;
+    background-color: #142b4a;
+    color: white;
+}
+
+.buttons button:hover {
+    background-color: #254d7a;
+}
+
+/* Recently reported items */
+
+.items {
+    padding: 50px 40px;
+}
+
+.items h2 {
+    text-align: center;
+    color: #142b4a;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.item-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.item-card {
+    background-color: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.item-card h3 {
+    color: #142b4a;
+    margin-bottom: 15px;
+}
+
+.item-card p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+
+
+/* =================================
+   CAMPUS LOST & FOUND PORTAL
+   LAVENDER DREAM THEME
+================================= */
+
+/* 1. General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8f5ff;
+    color: #302344;
+}
+
+
+/* 2. Navigation Bar */
+
+header {
+    background-color: #56358c;
+    color: white;
+    padding: 20px 50px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e5d3ff;
+}
+
+
+/* 3. Hero Section */
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #e9dcff,
+        #d9c4ff,
+        #f0e8ff
+    );
+}
+
+.hero h1 {
+    font-size: 44px;
+    color: #482778;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #59466f;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+
+/* 4. Search Bar */
+
+.hero input {
+    width: 350px;
+    max-width: 100%;
+    padding: 15px 18px;
+
+    border: 1px solid #c7b0e8;
+    border-radius: 10px;
+
+    font-size: 15px;
+    outline: none;
+    background-color: white;
+}
+
+.hero input:focus {
+    border-color: #8053c6;
+    box-shadow: 0 0 0 3px #8053c633;
+}
+
+
+/* 5. Buttons */
+
+button {
+    padding: 14px 22px;
+
+    background-color: #8053c6;
+    color: white;
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #60369e;
+    transform: translateY(-2px);
+}
+
+
+/* 6. Hero Buttons */
+
+.buttons {
+    margin-top: 30px;
+}
+
+.buttons button {
+    margin: 7px;
+    padding: 15px 25px;
+}
+
+.buttons button:first-child {
+    background-color: #60369e;
+}
+
+.buttons button:last-child {
+    background-color: #a477d4;
+}
+
+.buttons button:hover {
+    background-color: #482778;
+}
+
+
+/* 7. Recently Reported Items Section */
+
+.items {
+    padding: 65px 40px;
+}
+
+.items h2 {
+    text-align: center;
+    font-size: 32px;
+
+    color: #482778;
+    margin-bottom: 40px;
+}
+
+
+/* 8. Item Cards */
+
+.item-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.item-card {
+    background-color: white;
+
+    width: 280px;
+    padding: 28px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(87, 53, 140, 0.10);
+
+    border: 1px solid #eee5fa;
+
+    transition: 0.3s;
+}
+
+.item-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 10px 25px rgba(87, 53, 140, 0.18);
+}
+
+.item-card h3 {
+    color: #60369e;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.item-card p {
+    color: #71617f;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+
+/* 9. Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero input {
+        width: 100%;
+        max-width: 350px;
+        margin-bottom: 10px;
+    }
+
+    .items {
+        padding: 45px 15px;
+    }
+
+    .items h2 {
+        font-size: 26px;
+    }
+
+    .item-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+/* Report Form Section */
+
+.report-section {
+    display: none;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 35px;
+
+    background-color: white;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(87, 53, 140, 0.12);
+}
+
+.report-section h2 {
+    text-align: center;
+    color: #60369e;
+    margin-bottom: 25px;
+}
+
+.report-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.report-section label {
+    font-weight: 600;
+    color: #482778;
+}
+
+.report-section input,
+.report-section select,
+.report-section textarea {
+    padding: 13px;
+    border: 1px solid #d5c4eb;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.report-section textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.report-section button {
+    margin-top: 15px;
+}
+
+#formMessage {
+    text-align: center;
+    margin-top: 15px;
+    color: #60369e;
+}
+
+/* Registration and Login Pages */
+
+.register-section {
+    display: block;
+    margin: 60px auto;
+}
+
+.account-link {
+    text-align: center;
+    margin-top: 20px;
+    color: #59466f;
+}
+
+.account-link a {
+    color: #8053c6;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.account-link a:hover {
+    text-decoration: underline;
+}
+
+/* Item Cards Layout */
+
+.item-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding: 20px 0;
+}
+
+.item-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #e5d8f5;
+    box-shadow: 0 5px 18px rgba(86, 53, 140, 0.12);
+    transition: 0.3s;
+}
+
+.item-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(86, 53, 140, 0.2);
+}
+
+.item-card h3 {
+    color: #60369e;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.item-card p {
+    color: #71617f;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.item-card button {
+    margin-top: 10px;
+    width: 100%;
+}
+
+
+/* PROFILE MENU */
+
+.profile-menu {
+    position: relative;
+}
+
+.profile-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    padding: 0;
+    background: #e9dcff;
+    color: #56358c;
+    font-size: 23px;
+    border: 2px solid white;
+}
+
+.profile-icon:hover {
+    background: #d9c4ff;
+}
+
+.profile-dropdown {
+    display: none;
+    position: absolute;
+    top: 55px;
+    right: 0;
+    width: 220px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    z-index: 1000;
+}
+
+.profile-dropdown.show {
+    display: block;
+}
+
+.profile-dropdown h3 {
+    color: #56358c;
+    margin-bottom: 8px;
+}
+
+.profile-dropdown p {
+    color: #71617f;
+    font-size: 13px;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+.profile-dropdown a {
+    display: block;
+    color: #60369e;
+    margin: 12px 0;
+    text-decoration: none;
+}
+
+.profile-dropdown button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* WHATSAPP-STYLE INLINE CHAT */
+
+.inline-chat {
+    margin-top: 20px;
+    padding: 18px;
+    background: #f5f1fa;
+    border: 1px solid #e5dcef;
+    border-radius: 14px;
+}
+
+.inline-chat h4 {
+    color: #56358c;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.inline-message-area {
+    height: 280px;
+    overflow-y: auto;
+    padding: 16px;
+    background: #eee9f4;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Message bubbles */
+
+.inline-message {
+    max-width: 78%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    overflow-wrap: anywhere;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.inline-message p {
+    margin: 0;
+}
+
+.inline-message small {
+    display: block;
+    margin-top: 5px;
+    font-size: 10px;
+    opacity: 0.7;
+    text-align: right;
+}
+
+/* Your messages - right side */
+
+.inline-message.sent {
+    align-self: flex-end;
+    background: #d9c8f2;
+    color: #302344;
+    border-bottom-right-radius: 3px;
+}
+
+/* Other person's messages - left side */
+
+.inline-message.received {
+    align-self: flex-start;
+    background: #ffffff;
+    color: #302344;
+    border-bottom-left-radius: 3px;
+}
+
+/* Message input area */
+
+.inline-message-form {
+    display: flex;
+    align-items: flex-end;
+    gap: 9px;
+    margin-top: 14px;
+    width: 100%;
+}
+
+.inline-message-form textarea {
+    flex: 1;
+    min-width: 0;
+    height: 75px;
+    padding: 13px 15px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #302344 !important;
+    background: #ffffff !important;
+    border: 1px solid #d5c8e5;
+    border-radius: 10px;
+    outline: none;
+    resize: vertical;
+}
+
+.inline-message-form textarea::placeholder {
+    color: #958ba0;
+}
+
+.inline-message-form textarea:focus {
+    border-color: #8053c6;
+}
+
+/* Smaller send button */
+
+.inline-message-form button {
+    width: auto;
+    height: 40px;
+    padding: 0 17px;
+    margin: 0;
+    background: #68439b;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.inline-message-form button:hover {
+    background: #503078;
+    transform: none;
+}
+ 

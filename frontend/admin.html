@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Campus Lost & Found</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Campus Lost & Found</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#" id="adminLogout">Logout</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Admin Dashboard</h1>
+        <p>Manage campus lost and found activities.</p>
+    </section>
+
+    <!-- STATISTICS -->
+
+    <section class="items">
+        <h2>Dashboard Statistics</h2>
+
+        <div class="item-container" id="statsContainer">
+            <div class="item-card">
+                <h3>Total Users</h3>
+                <p id="totalUsers">0</p>
+            </div>
+
+            <div class="item-card">
+                <h3>Total Items</h3>
+                <p id="totalItems">0</p>
+            </div>
+
+            <div class="item-card">
+                <h3>Lost Items</h3>
+                <p id="lostItems">0</p>
+            </div>
+
+            <div class="item-card">
+                <h3>Found Items</h3>
+                <p id="foundItems">0</p>
+            </div>
+
+            <div class="item-card">
+                <h3>Total Claims</h3>
+                <p id="totalClaims">0</p>
+            </div>
+
+            <div class="item-card">
+                <h3>Pending Claims</h3>
+                <p id="pendingClaims">0</p>
+            </div>
+
+            <div class="item-card">
+                <h3>Approved Claims</h3>
+                <p id="approvedClaims">0</p>
+            </div>
+
+            <div class="item-card">
+                <h3>Rejected Claims</h3>
+                <p id="rejectedClaims">0</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ALL REPORTED ITEMS -->
+
+    <section class="items">
+        <h2>Manage Reported Items</h2>
+
+        <div class="item-container" id="adminItemsContainer">
+            <p>Loading items...</p>
+        </div>
+    </section>
+
+
+    <!-- ALL CLAIMS -->
+
+    <section class="items">
+        <h2>Manage Claims</h2>
+
+        <div class="item-container" id="adminClaimsContainer">
+            <p>Loading claims...</p>
+        </div>
+    </section>
+
+    <script src="js/admin.js"></script>
+
+</body>
+</html>
