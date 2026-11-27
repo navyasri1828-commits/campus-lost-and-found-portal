@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/admin";
+const API_URL = "https://campus-lost-and-found-portal-uvej.onrender.com/api/admin";
 
 const token = sessionStorage.getItem("token");
 const user = JSON.parse(sessionStorage.getItem("user") || "null");
