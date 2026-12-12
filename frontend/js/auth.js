@@ -63,7 +63,7 @@ if (loginForm) {
 
         try {
             const response = await fetch(
-                "https://campus-lost-and-found-portal-uvej.onrender.com",
+                "https://campus-lost-and-found-portal-uvej.onrender.com/api/auth/login",
                 {
                     method: "POST",
                     headers: {
@@ -81,7 +81,6 @@ if (loginForm) {
             message.textContent = data.message;
 
             if (response.ok) {
-
                 console.log("LOGIN RESPONSE:", data);
                 console.log("TOKEN RECEIVED:", data.token);
                 console.log("USER RECEIVED:", data.user);
@@ -90,11 +89,11 @@ if (loginForm) {
                 sessionStorage.setItem("user", JSON.stringify(data.user));
 
                 if (data.user.role === "admin") {
-    window.location.href = "admin.html";
-} else {
-    window.location.href = "dashboard.html";
-}
-}
+                    window.location.href = "admin.html";
+                } else {
+                    window.location.href = "dashboard.html";
+                }
+            }
 
         } catch (error) {
             message.textContent = "Unable to connect to the server!";
